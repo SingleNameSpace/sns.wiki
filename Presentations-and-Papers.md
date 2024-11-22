@@ -3,7 +3,8 @@
 * 2nd SNS Working Group [10/15/2024]
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/17621286/SNS.Working.Group.101524.pptx)
 * 3rd SNS Working Group @ SC24 [11/19/2024]
-  * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/17822375/SC24.SNS.Slides.111924.pdf)
+  * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/17853403/Meeting.Notes_Single.Name.Space.Working.Group.Meeting_11192024.docx)
+  * An Introduction to the Single Namespace Working Group - Will Baird, Guardant Health [\[Slides\]](https://github.com/user-attachments/files/17822375/SC24.SNS.Slides.111924.pdf)
   * A brief chat about UQ’s Global Data Fabric. - Jake Carroll, University of Queensland [\[Slides\]](https://github.com/user-attachments/files/17822404/SNSWG_20241119_Jake_Carroll_UQ.pdf)
   * An Tri-Lab WAN-omatic - Cameron Harr & Todd Heer, LLNL [\[Slides\]](https://github.com/user-attachments/files/17822420/CHarr_SC24_SingleNamespaceWG.pdf)
 
