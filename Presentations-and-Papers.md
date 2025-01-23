@@ -9,8 +9,7 @@
   * A brief chat about UQ’s Global Data Fabric. - Jake Carroll, University of Queensland [\[Slides\]](https://github.com/user-attachments/files/17822404/SNSWG_20241119_Jake_Carroll_UQ.pdf)
   * An Introduction to the Single Namespace Working Group - Will Baird, Guardant Health [\[Slides\]](https://github.com/user-attachments/files/17822375/SC24.SNS.Slides.111924.pdf)
 * 4th SNS Working Group @ Seagate [1/23/2025]
-  * Single Namespace Requirements Document - Will Baird, Guardant Health [\[Word Doc\]](https://github.com/user-attachments/files/18523677/Single.Namespace.Requirements.Document.v3.1.1.docx)
-
+  * Single Namespace Requirements Document [\[Word Doc\]](https://github.com/user-attachments/files/18525323/Single.Namespace.Requirements.Document.012025.v3.1.docx)
 
 
 
