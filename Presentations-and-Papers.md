@@ -11,6 +11,7 @@
 * 4th SNS Working Group @ Seagate [1/23/2025]
   * Single Namespace Requirements Document [\[Word Doc\]](https://github.com/user-attachments/files/18525323/Single.Namespace.Requirements.Document.012025.v3.1.docx)
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/18538988/SNS.Working.Group.Slides.012325.pptx)
+  * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/18544200/Meeting.notes-.Single.Name.Space.-.Seagate.-.01232025.docx)
 
 
 
