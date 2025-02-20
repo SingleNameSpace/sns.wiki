@@ -13,5 +13,5 @@
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/18538988/SNS.Working.Group.Slides.012325.pptx)
   * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/18544200/Meeting.notes-.Single.Name.Space.-.Seagate.-.01232025.docx)
   * SNS - Jeremy Franzen, InterVenn [\[Slides\]](https://github.com/user-attachments/files/18580398/InterVenn.SNS.Presentation.pdf)
-
-
+* 5th SNS Working Group @ Guardant Health [2/19/2025]
+  * SNS Thoughts - Jeremy Franzen, InterVenn [\[Slides\]](https://github.com/user-attachments/files/18894099/SNS.thoughts.pdf)
