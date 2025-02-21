@@ -15,3 +15,4 @@
   * SNS - Jeremy Franzen, InterVenn [\[Slides\]](https://github.com/user-attachments/files/18580398/InterVenn.SNS.Presentation.pdf)
 * 5th SNS Working Group @ Guardant Health [2/19/2025]
   * SNS Thoughts - Jeremy Franzen, InterVenn [\[Slides\]](https://github.com/user-attachments/files/18894099/SNS.thoughts.pdf)
+  * The Metadata Challenge - Tomer Perry, DDN [\[Slides\]](https://github.com/user-attachments/files/18897958/SNS-Metadata.by.Tomer.Perry.DDN.022025.pdf)
