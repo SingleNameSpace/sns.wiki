@@ -16,3 +16,7 @@
 * 5th SNS Working Group @ Guardant Health [2/19/2025]
   * SNS Thoughts - Jeremy Franzen, InterVenn [\[Slides\]](https://github.com/user-attachments/files/18894099/SNS.thoughts.pdf)
   * The Metadata Challenge - Tomer Perry, DDN [\[Slides\]](https://github.com/user-attachments/files/18897958/SNS-Metadata.by.Tomer.Perry.DDN.022025.pdf)
+* 6th SNS Working Group @ NetApp [3/26/2025]
+  * What's In It for Me? - Constatine Arnold, Roche [\[Slides\]](https://github.com/user-attachments/files/19511544/SNS.-.Single.Namespace.Workgroup.-.What.s.in.it.for.me.-.250326.pdf)
+
+
