@@ -20,6 +20,7 @@
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/19513045/SNS.working.Group.032625.pptx)
   * What's In It for Me? - Constatine Arnold, Roche [\[Slides\]](https://github.com/user-attachments/files/19511544/SNS.-.Single.Namespace.Workgroup.-.What.s.in.it.for.me.-.250326.pdf)
 * 7th SNS Working Group @ IBM [4/29/2025]
+  * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/20620916/SNS.Working.Group.052825.pptx)
   * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/20620885/Meeting.notes-.Single.Name.Space.-.IBM.-.04292025.docx)
 * 8th SNS Working Group @ Guardant Health [5/28/2025]
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/20620828/SNS.Working.Group.052825.pptx)
