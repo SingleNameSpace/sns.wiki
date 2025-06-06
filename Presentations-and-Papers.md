@@ -24,4 +24,5 @@
 * 8th SNS Working Group @ Guardant Health [5/28/2025]
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/20620828/SNS.Working.Group.052825.pptx)
   * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/20620873/SNS.Working.Group.052825.pptx)
-
+  * Single Namespace Project Overview [\[Slides\]](https://github.com/user-attachments/files/20620956/SNS.Project.Overview.060325.pptx)
+  * Single Namespace Definitions [\[Slides\]](https://github.com/user-attachments/files/20620958/SNS.Definitions.050925.pptx)
