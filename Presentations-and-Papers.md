@@ -28,3 +28,6 @@
   * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/20620873/SNS.Working.Group.052825.pptx)
   * Single Namespace Project Overview [\[Slides\]](https://github.com/user-attachments/files/20620956/SNS.Project.Overview.060325.pptx)
   * Single Namespace Definitions [\[Slides\]](https://github.com/user-attachments/files/20620958/SNS.Definitions.050925.pptx)
+* 9th SNS Working Group @ Guardant Health [6/24/2025]
+  * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/20916632/SNS.Working.Group.062525.pptx)
+  * Workflow Diagrams [\[Slides\]](https://github.com/user-attachments/files/20916651/Single.Namespace.Working.Group.-.20250624.-.June.workshop.pdf)
