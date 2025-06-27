@@ -30,4 +30,5 @@
   * Single Namespace Definitions [\[Slides\]](https://github.com/user-attachments/files/20620958/SNS.Definitions.050925.pptx)
 * 9th SNS Working Group @ Guardant Health [6/24/2025]
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/20916632/SNS.Working.Group.062525.pptx)
+  * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/20954981/Meeting.notes-.Single.Name.Space.-.Guardant.Health.-.06242025.docx)
   * Workflow Diagrams - Constatine Arnold, Roche [\[Slides\]](https://github.com/user-attachments/files/20916651/Single.Namespace.Working.Group.-.20250624.-.June.workshop.pdf)
