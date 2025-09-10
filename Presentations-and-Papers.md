@@ -32,3 +32,5 @@
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/20916632/SNS.Working.Group.062525.pptx)
   * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/20954981/Meeting.notes-.Single.Name.Space.-.Guardant.Health.-.06242025.docx)
   * Workflow Diagrams - Constatine Arnold, Roche [\[Slides\]](https://github.com/user-attachments/files/20916651/Single.Namespace.Working.Group.-.20250624.-.June.workshop.pdf)
+* 10th SNS Working Group @ Guardant Health [8/27/2025]
+  * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/22257235/Meeting.notes-.Single.Name.Space.-.Guardant.Health.-.08272025.docx)
