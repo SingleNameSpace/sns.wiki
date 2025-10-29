@@ -38,4 +38,6 @@
   * Meeting Outline [\[Slides\]](https://github.com/user-attachments/files/22567085/SNS.working.group.092425.pptx)
   * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/22568026/Meeting.notes-.Single.Name.Space.-.Guardant.Health.-.09252025.docx)
   * Single Namespace Definitions [\[Slides\]](https://github.com/user-attachments/files/22567118/SNS.Updated.Definitions.09-24-2025.pdf)
+* 12th SNS Working Group @ Genentech [10/22/2025]
+  * Meeting Outline - Ashton Madley, Sycomp [\[Minutes\]](https://github.com/user-attachments/files/23218000/Meeting.notes-.Single.Name.Space.-.Guardant.Health.-.10222025.docx)
 
